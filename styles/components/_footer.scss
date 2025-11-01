@@ -1,0 +1,46 @@
+footer {
+  background: var(--accent);
+  margin-top: 5rem;
+  > :first-child {
+    width: 262px;
+    ul {
+      list-style: none;
+      li {
+        margin-bottom: 16px;
+        a {
+          background-color: var(--bg);
+          padding: 8px 16px;
+          font-size: 1.2rem;
+          color: var(--primary);
+          text-decoration: none;
+        }
+      }
+    }
+  }
+  > :last-child {
+    width: 368px;
+    color: var(--bg);
+    a {
+      background-color: var(--bg);
+      padding: 4px 8px;
+      color: var(--primary);
+      text-decoration: none;
+    }
+  }
+}
+
+#footer-icon {
+  width: 360px;
+  margin-top: 1.5rem;
+}
+
+#footer-site-title {
+  font-family: "pangaia";
+  font-size: calc(2rem + 1vw);
+  margin: 1.5rem 0;
+}
+
+#footer-since {
+  font-family: "pangaia";
+  font-size: 1.2rem;
+}

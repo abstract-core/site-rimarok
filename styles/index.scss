@@ -1,0 +1,106 @@
+@use "../node_modules/nebula-atoms/styles/core" with (
+  $container-width: 820px
+);
+
+@use "./components/navbar";
+@use "./components/footer";
+
+:root {
+  --bg: #0a3a61;
+  --primary: #fff;
+  --accent: #55ff99;
+  --dark: #0e181f;
+}
+
+@font-face {
+  font-family: "pangaia";
+  src: url("/fonts/PPPangaia-Bold.otf");
+}
+
+@font-face {
+  font-family: "open";
+  src: url("/fonts/OpenSans-Regular.ttf");
+}
+
+body {
+  font-family: "open";
+  background-color: var(--bg);
+  color: var(--primary);
+}
+
+#container {
+  margin-top: 30vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "pangaia";
+}
+
+h1 {
+  font-size: calc(2rem + 1.5vw);
+}
+h2 {
+  font-size: calc(1.325rem + 0.9vw);
+}
+h3 {
+  font-size: calc(1.225rem + 0.6vw);
+}
+
+p > a,
+#navbar-menu a,
+footer a {
+  color: var(--accent);
+  font-family: "pangaia";
+  font-weight: bold;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+p > img {
+  display: block;
+  margin: 3rem auto 0;
+}
+
+h2 {
+  margin-top: 4rem;
+}
+h3 {
+  margin-top: 3rem;
+}
+
+blockquote {
+  margin-top: 4rem;
+  background-color: var(--accent);
+  color: var(--bg);
+  font-family: "pangaia";
+  font-size: 1.2rem;
+  border-radius: 8px;
+  margin: 0 16px 36px 16px;
+  padding: 1rem 2rem;
+}
+
+@mixin button {
+  background-color: var(--accent);
+  color: var(--bg);
+  padding: 20px 24px 16px;
+  margin-left: 16px;
+  text-decoration: none;
+}
+
+.btn-p {
+  margin-top: 48px;
+}
+
+.btn,
+.btn-list a {
+  @include button;
+}
+
+ul > li {
+  margin-bottom: 4px;
+}
