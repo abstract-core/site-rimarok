@@ -3,6 +3,7 @@ public/**/*.*
 !public/fonts/*.*
 !public/banniere.svg
 !public/favicon.svg
+!public/portrait.png
 !public/menu-open.svg
 !public/menu-close.svg
 src/data

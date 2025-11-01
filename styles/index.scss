@@ -80,7 +80,7 @@ blockquote {
   font-family: "pangaia";
   font-size: 1.2rem;
   border-radius: 8px;
-  margin: 0 16px 36px 16px;
+  margin: 36px 0;
   padding: 1rem 2rem;
 }
 
@@ -88,7 +88,6 @@ blockquote {
   background-color: var(--accent);
   color: var(--bg);
   padding: 20px 24px 16px;
-  margin-left: 16px;
   text-decoration: none;
 }
 
