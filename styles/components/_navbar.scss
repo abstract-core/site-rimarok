@@ -7,6 +7,7 @@
     left: 0;
     top: 0;
     width: 100%;
+    min-width: 720px;
   }
   #navbar-menu a {
     background-color: var(--bg);
@@ -19,7 +20,7 @@
 #navbar-responsive {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: calc(12px + 0.5vw);
 }
 #navbar-favicon img {
   width: calc(50px + 2vw);
