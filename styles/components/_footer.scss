@@ -19,6 +19,7 @@ footer {
   }
   > :last-child {
     width: 368px;
+    max-width: 100%;
     color: var(--bg);
     a {
       background-color: var(--bg);

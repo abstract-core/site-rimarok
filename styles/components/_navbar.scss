@@ -1,6 +1,10 @@
 #navbar {
   padding: 4vw 16px 16px 4vw;
   align-items: start !important;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  height: calc(390px + 8vw);
   > img {
     z-index: -1;
     position: absolute;
